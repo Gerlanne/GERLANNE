@@ -21,6 +21,7 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=python,mysql,supabase,git,github,linux&perline=6" />
   </a>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" height="48" alt="SQL" title="SQL" />
 </p>
 
 ---
