@@ -1,29 +1,26 @@
 <h1 align="center">👋 Olá, eu sou Gerlanne Moniquy</h1>
 
 <p align="center">
-   🎓 Análise e Desenvolvimento de Sistemas 
+   ⚙️ Desenvolvedora Back-end | 🎓 Análise e Desenvolvimento de Sistemas
 </p>
 
 ---
 
 ## 📖 Sobre mim
 
-- 🎓 Cursando **Análise e Desenvolvimento de Sistemas**- 🚀 Aprimorando conhecimentos em **HTML, CSS, JavaScript e PHP**
-- 🗄️ Estudando bancos de dados com **MySQL**
-- 💡 Usuária do **VS Code** e entusiasta de código limpo e organizado
+- 🎓 Cursando **Análise e Desenvolvimento de Sistemas**
+- ⚙️ Desenvolvedora **back-end**, criando sistemas que funcionam por trás das aplicações: APIs, autenticação de usuários e integração com banco de dados
+- 🔐 Estudando **cibersegurança** (redes e Linux) para aplicar boas práticas de segurança no back-end
+- 💡 Entusiasta de código limpo e organizado
 
 ---
 
 ## 🚀 Tecnologias e Ferramentas
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,mysql,supabase,git,github,linux&perline=6" />
+  </a>
 </p>
 
 ---
@@ -32,8 +29,10 @@
 
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
-| [VIVA-IMC](https://github.com/Gerlanne/VIVA-IMC) | Página de saúde e bem-estar com calculadora de IMC | HTML, CSS, JavaScript |
+| **Sentinela Recife** 🎓 | Projeto acadêmico em equipe: sistema web para cuidar da cidade do Recife. Atuei no **back-end** (API, login e permissões). Concorrente ao Prêmio Recife de Inovação 2026 | Supabase, HTML, CSS, JavaScript |
 | [sistema-de-estoque](https://github.com/Gerlanne/sistema-de-estoque) | Sistema de controle de estoque | Python |
+| [verificador-de-senha](https://github.com/Gerlanne/verificador-de-senha) | Verifica se uma senha é fraca ou forte | Python |
+| [VIVA-IMC](https://github.com/Gerlanne/VIVA-IMC) | Página de saúde e bem-estar com calculadora de IMC | HTML, CSS, JavaScript |
 
 ---
 
